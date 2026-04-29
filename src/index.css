@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  /* Acá definimos tus colores de marca para Gen-A */
+  --color-gen-blue: #1e3a8a;
+  --color-gen-black: #08060d;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
